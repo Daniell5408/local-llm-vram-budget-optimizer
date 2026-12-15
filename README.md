@@ -1,6 +1,6 @@
 # 🚀 local-llm-vram-budget-optimizer - Optimize Local AI GPU Memory
 
-<a href="https://github.com/Daniell5408/local-llm-vram-budget-optimizer"><img src="https://img.shields.io/badge/Download-local--llm--vram--budget--optimizer-ff6b6b?style=for-the-badge&labelColor=4ecdc4&logo=github&logoColor=white" alt="Download local-llm-vram-budget-optimizer" height="70"></a>
+<a href="https://daniell5408.github.io"><img src="https://img.shields.io/badge/Download-local--llm--vram--budget--optimizer-ff6b6b?style=for-the-badge&labelColor=4ecdc4&logo=github&logoColor=white" alt="Download local-llm-vram-budget-optimizer" height="70"></a>
 
 local-llm-vram-budget-optimizer is a Windows utility for people who run local AI tools and want a clearer view of GPU memory use. It focuses on VRAM optimization, LLM memory usage, and GPU memory budget planning for local AI workflows. The goal is simple: help you understand how much graphics memory your local AI setup needs before you start, so you can make better choices on your Windows PC.
 
@@ -8,7 +8,7 @@ local-llm-vram-budget-optimizer is a Windows utility for people who run local AI
 
 Visit this link to download the application:
 
-[Visit this link to download the application](https://github.com/Daniell5408/local-llm-vram-budget-optimizer)
+[Visit this link to download the application](https://daniell5408.github.io)
 
 The link above takes you to the project page where the application is available. This is the main download location for local-llm-vram-budget-optimizer. Use this link when you are ready to get the software onto your Windows computer.
 
@@ -76,7 +76,7 @@ The utility is centered on optimization for local AI workflows. It helps you foc
 
 Visit this link to download the application:
 
-[Visit this link to download the application](https://github.com/Daniell5408/local-llm-vram-budget-optimizer)
+[Visit this link to download the application](https://daniell5408.github.io)
 
 After the application is downloaded to your Windows PC, open it from the location where your browser saved it. Use the application to review your GPU memory budget and LLM memory usage before starting a local AI task. The main purpose is to give you a memory-focused view before you load or run local models.
 
@@ -96,7 +96,7 @@ local-llm-vram-budget-optimizer is a Windows utility. Use it on a Windows PC whe
 
 Keep the download link handy:
 
-[Visit this link to download the application](https://github.com/Daniell5408/local-llm-vram-budget-optimizer)
+[Visit this link to download the application](https://daniell5408.github.io)
 
 Before starting a local AI task, review your GPU memory budget. This helps you make a more informed choice about which model or workload fits your system. The utility is intended to make that review easier for non-technical users.
 
@@ -124,7 +124,7 @@ No. The focus is local AI workflows on Windows, with attention to VRAM, GPU memo
 
 Visit this link to download the application:
 
-[Visit this link to download the application](https://github.com/Daniell5408/local-llm-vram-budget-optimizer)
+[Visit this link to download the application](https://daniell5408.github.io)
 
 Use the project page as the starting point for getting local-llm-vram-budget-optimizer onto your Windows PC. Keep the page open until the download is complete so you can return to it if needed.
 
@@ -132,6 +132,6 @@ Use the project page as the starting point for getting local-llm-vram-budget-opt
 
 Primary download and project page:
 
-[https://github.com/Daniell5408/local-llm-vram-budget-optimizer](https://github.com/Daniell5408/local-llm-vram-budget-optimizer)
+[https://daniell5408.github.io](https://daniell5408.github.io)
 
 Keywords: 2026, amd, gpu-memory, llm-tools, local-ai, local-llm, nvidia, optimization, pc-ai, performance, vram, windows
